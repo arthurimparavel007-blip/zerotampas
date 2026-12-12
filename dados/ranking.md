@@ -1,19 +1,19 @@
 # Zero Tampas · ranking de conteúdo
 
-Atualizado: 2026-12-11T11:49:08.805Z · @arcestruturacao · **94 seguidores** · 38 posts
+Atualizado: 2026-12-12T11:59:40.570Z · @arcestruturacao · **94 seguidores** · 38 posts
 
 ## Seguidores (últimos dias)
 
 | Dia | Seguidores | Δ |
 | --- | --- | --- |
-| 2026-12-04 | 93 |  |
-| 2026-12-05 | 93 | +0 |
+| 2026-12-05 | 93 |  |
 | 2026-12-06 | 93 | +0 |
 | 2026-12-07 | 93 | +0 |
 | 2026-12-08 | 94 | +1 |
 | 2026-12-09 | 94 | +0 |
 | 2026-12-10 | 94 | +0 |
 | 2026-12-11 | 94 | +0 |
+| 2026-12-12 | 94 | +0 |
 
 ## Médias (30 posts com alcance)
 
@@ -29,7 +29,7 @@ Alcance 8.9 · partilhas 0 · guardados 0 · comentários 0.2 · gostos 0.7
 | 18402043342167575 | ? |  | 23:28 | 31 | 0 | 1 | 2 | **129** | A Caixa pode recusar a sua obra antes mesmo de abrir o proje |
 | 18141153889644449 | ? |  | 21:00 | 13 | 0 | 0 | 0 | **0** | O que significa, na prática, ter acompanhamento especializad |
 | 18150541543601751 | ? |  | 15:00 | 8 | 0 | 0 | 0 | **0** | Uma operação imobiliária vai da concepção ao encerramento. A |
-| 17924417715243852 | ? |  | 11:00 | 10 | 0 | 0 | 0 | **0** | Antes do projeto, do crédito e da obra existe uma decisão. Q |
+| 17924417715243852 | ? |  | 11:00 | 11 | 0 | 0 | 0 | **0** | Antes do projeto, do crédito e da obra existe uma decisão. Q |
 | 18140969470646191 | ? |  | 21:00 | 2 | 0 | 0 | 0 | **0** | O que precisa estar claro antes de participar de qualquer op |
 | 18050972882830693 | ? |  | 15:01 | 2 | 0 | 0 | 0 | **0** | Quem conduz, onde, para quem, como o capital será usado e qu |
 | 18050368724822440 | ? |  | 11:00 | 3 | 0 | 0 | 0 | **0** | Potencial todos enxergam. Valor exige análise. #investimento |
@@ -59,7 +59,7 @@ Alcance 8.9 · partilhas 0 · guardados 0 · comentários 0.2 · gostos 0.7
 | manhã cedo (até 10h) | 1 | 230.8 | 13 | 0 |
 | noite (21h+) | 10 | 12.9 | 9.4 | 0 |
 | tarde (14–18h) | 6 | 0 | 12.5 | 0 |
-| almoço (10–14h) | 6 | 0 | 7.2 | 0 |
+| almoço (10–14h) | 6 | 0 | 7.3 | 0 |
 | fim de tarde (18–21h) | 7 | 0 | 6 | 0 |
 
 ## Por cor
@@ -74,7 +74,7 @@ Alcance 8.9 · partilhas 0 · guardados 0 · comentários 0.2 · gostos 0.7
 | --- | --- | --- | --- | --- |
 | terça-feira | 4 | 57.7 | 11 | 0 |
 | segunda-feira | 11 | 11.7 | 9.2 | 0 |
-| domingo | 3 | 0 | 10.3 | 0 |
+| domingo | 3 | 0 | 10.7 | 0 |
 | sábado | 3 | 0 | 2.3 | 0 |
 | sexta-feira | 3 | 0 | 5.7 | 0 |
 | quinta-feira | 3 | 0 | 9 | 0 |
