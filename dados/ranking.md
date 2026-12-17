@@ -1,19 +1,19 @@
 # Zero Tampas · ranking de conteúdo
 
-Atualizado: 2026-12-16T09:58:59.437Z · @arcestruturacao · **95 seguidores** · 38 posts
+Atualizado: 2026-12-17T02:52:47.615Z · @arcestruturacao · **95 seguidores** · 38 posts
 
 ## Seguidores (últimos dias)
 
 | Dia | Seguidores | Δ |
 | --- | --- | --- |
-| 2026-12-09 | 94 |  |
-| 2026-12-10 | 94 | +0 |
+| 2026-12-10 | 94 |  |
 | 2026-12-11 | 94 | +0 |
 | 2026-12-12 | 94 | +0 |
 | 2026-12-13 | 94 | +0 |
 | 2026-12-14 | 94 | +0 |
 | 2026-12-15 | 95 | +1 |
 | 2026-12-16 | 95 | +0 |
+| 2026-12-17 | 95 | +0 |
 
 ## Médias (21 posts com alcance)
 
