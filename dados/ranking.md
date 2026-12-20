@@ -1,23 +1,23 @@
 # Zero Tampas · ranking de conteúdo
 
-Atualizado: 2026-12-19T01:43:53.927Z · @arcestruturacao · **96 seguidores** · 38 posts
+Atualizado: 2026-12-20T01:28:43.638Z · @arcestruturacao · **97 seguidores** · 38 posts
 
 ## Seguidores (últimos dias)
 
 | Dia | Seguidores | Δ |
 | --- | --- | --- |
-| 2026-12-12 | 94 |  |
-| 2026-12-13 | 94 | +0 |
+| 2026-12-13 | 94 |  |
 | 2026-12-14 | 94 | +0 |
 | 2026-12-15 | 95 | +1 |
 | 2026-12-16 | 95 | +0 |
 | 2026-12-17 | 95 | +0 |
 | 2026-12-18 | 95 | +0 |
 | 2026-12-19 | 96 | +1 |
+| 2026-12-20 | 97 | +1 |
 
 ## Médias (21 posts com alcance)
 
-Alcance 9.5 · partilhas 0 · guardados 0 · comentários 0 · gostos 0.5
+Alcance 9.6 · partilhas 0 · guardados 0 · comentários 0 · gostos 0.5
 
 **Nota** = (partilhas×3 + guardados×2 + comentários) por 1000 de alcance. Partilhas por mensagem são o sinal que mais pesa no alcance para não-seguidores.
 
@@ -25,7 +25,7 @@ Alcance 9.5 · partilhas 0 · guardados 0 · comentários 0 · gostos 0.5
 
 | Post | Template | Cor | Hora | Alcance | Partilhas | Guardados | Coment. | Nota | Texto |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 18141153889644449 | ? |  | 21:00 | 15 | 0 | 0 | 0 | **0** | O que significa, na prática, ter acompanhamento especializad |
+| 18141153889644449 | ? |  | 21:00 | 17 | 0 | 0 | 0 | **0** | O que significa, na prática, ter acompanhamento especializad |
 | 18150541543601751 | ? |  | 15:00 | 19 | 0 | 0 | 0 | **0** | Uma operação imobiliária vai da concepção ao encerramento. A |
 | 17924417715243852 | ? |  | 11:00 | 13 | 0 | 0 | 0 | **0** | Antes do projeto, do crédito e da obra existe uma decisão. Q |
 | 18140969470646191 | ? |  | 21:00 | 3 | 0 | 0 | 0 | **0** | O que precisa estar claro antes de participar de qualquer op |
@@ -50,13 +50,13 @@ Alcance 9.5 · partilhas 0 · guardados 0 · comentários 0 · gostos 0.5
 
 | template | Posts | Nota média | Alcance médio | Partilhas médias |
 | --- | --- | --- | --- | --- |
-| ? | 21 | 0 | 9.5 | 0 |
+| ? | 21 | 0 | 9.6 | 0 |
 
 ## Por faixa horária
 
 | faixa | Posts | Nota média | Alcance médio | Partilhas médias |
 | --- | --- | --- | --- | --- |
-| noite (21h+) | 9 | 0 | 7.3 | 0 |
+| noite (21h+) | 9 | 0 | 7.6 | 0 |
 | tarde (14–18h) | 6 | 0 | 14.3 | 0 |
 | almoço (10–14h) | 6 | 0 | 7.8 | 0 |
 
@@ -64,13 +64,13 @@ Alcance 9.5 · partilhas 0 · guardados 0 · comentários 0 · gostos 0.5
 
 | cor | Posts | Nota média | Alcance médio | Partilhas médias |
 | --- | --- | --- | --- | --- |
-| ? | 21 | 0 | 9.5 | 0 |
+| ? | 21 | 0 | 9.6 | 0 |
 
 ## Por dia da semana
 
 | dia_semana | Posts | Nota média | Alcance médio | Partilhas médias |
 | --- | --- | --- | --- | --- |
-| domingo | 3 | 0 | 15.7 | 0 |
+| domingo | 3 | 0 | 16.3 | 0 |
 | sábado | 3 | 0 | 3 | 0 |
 | sexta-feira | 3 | 0 | 5.7 | 0 |
 | quinta-feira | 3 | 0 | 9 | 0 |
