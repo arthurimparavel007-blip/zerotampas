@@ -1,23 +1,23 @@
 # Zero Tampas · ranking de conteúdo
 
-Atualizado: 2026-12-22T03:34:09.661Z · @arcestruturacao · **97 seguidores** · 41 posts
+Atualizado: 2026-12-23T02:58:02.728Z · @arcestruturacao · **96 seguidores** · 41 posts
 
 ## Seguidores (últimos dias)
 
 | Dia | Seguidores | Δ |
 | --- | --- | --- |
-| 2026-12-15 | 95 |  |
-| 2026-12-16 | 95 | +0 |
+| 2026-12-16 | 95 |  |
 | 2026-12-17 | 95 | +0 |
 | 2026-12-18 | 95 | +0 |
 | 2026-12-19 | 96 | +1 |
 | 2026-12-20 | 97 | +1 |
 | 2026-12-21 | 97 | +0 |
 | 2026-12-22 | 97 | +0 |
+| 2026-12-23 | 96 | -1 |
 
-## Médias (21 posts com alcance)
+## Médias (18 posts com alcance)
 
-Alcance 9.4 · partilhas 0 · guardados 0 · comentários 0 · gostos 0.4
+Alcance 15.1 · partilhas 0 · guardados 0 · comentários 0 · gostos 0.3
 
 **Nota** = (partilhas×3 + guardados×2 + comentários) por 1000 de alcance. Partilhas por mensagem são o sinal que mais pesa no alcance para não-seguidores.
 
@@ -25,8 +25,8 @@ Alcance 9.4 · partilhas 0 · guardados 0 · comentários 0 · gostos 0.4
 
 | Post | Template | Cor | Hora | Alcance | Partilhas | Guardados | Coment. | Nota | Texto |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 18006306750102228 | ? |  | 22:03 | 3 | 0 | 0 | 0 | **0** | De terreno vazio a prédio, com só 20% de dinheiro próprio 🏗 |
-| 18104419163689838 | ? |  | 22:01 | 16 | 0 | 0 | 0 | **0** | 4 dicas pra sua construtora lançar com crédito da Caixa em 2 |
+| 18006306750102228 | ? |  | 22:03 | 14 | 0 | 0 | 0 | **0** | De terreno vazio a prédio, com só 20% de dinheiro próprio 🏗 |
+| 18104419163689838 | ? |  | 22:01 | 110 | 0 | 0 | 0 | **0** | 4 dicas pra sua construtora lançar com crédito da Caixa em 2 |
 | 18079228616783797 | ? |  | 21:59 | 2 | 0 | 0 | 0 | **0** | ⚖️ O famoso tribunal das construtoras. A sua seria culpada o |
 | 18141153889644449 | ? |  | 21:00 | 20 | 0 | 0 | 0 | **0** | O que significa, na prática, ter acompanhamento especializad |
 | 18150541543601751 | ? |  | 15:00 | 19 | 0 | 0 | 0 | **0** | Uma operação imobiliária vai da concepção ao encerramento. A |
@@ -40,40 +40,39 @@ Alcance 9.4 · partilhas 0 · guardados 0 · comentários 0 · gostos 0.4
 
 | Post | Template | Cor | Hora | Alcance | Partilhas | Guardados | Coment. | Nota | Texto |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 18118837088171411 | ? |  | 11:00 | 10 | 0 | 0 | 0 | **0** | Patrimônio construído com critério começa pela leitura do co |
-| 17920080912517895 | ? |  | 15:01 | 16 | 0 | 0 | 0 | **0** | Prédios são o resultado. O que vem antes é o movimento de um |
-| 17897210994618742 | ? |  | 21:00 | 5 | 0 | 0 | 0 | **0** | Localização, projeto, responsáveis, estrutura e riscos: cinc |
 | 17990056053102392 | ? |  | 11:00 | 10 | 0 | 0 | 0 | **0** | O primeiro concreto é consequência. Diagnóstico, planejament |
 | 18027328940719160 | ? |  | 15:00 | 20 | 0 | 0 | 0 | **0** | O trabalho mais importante de uma operação muitas vezes não  |
+| 18355449790283811 | ? |  | 21:00 | 10 | 0 | 0 | 0 | **0** | Da preparação da construtora ao acompanhamento das medições: |
+| 18024586715975033 | ? |  | 11:00 | 8 | 0 | 0 | 0 | **0** | Cidades deixam sinais antes de mudar. Quem acompanha esses s |
+| 18151322131584425 | ? |  | 15:00 | 17 | 0 | 0 | 0 | **0** | Entre 2010 e 2022, a Grande Goiânia mudou de tamanho e de fo |
 
 ## Por template
 
 | template | Posts | Nota média | Alcance médio | Partilhas médias |
 | --- | --- | --- | --- | --- |
-| ? | 21 | 0 | 9.4 | 0 |
+| ? | 18 | 0 | 15.1 | 0 |
 
 ## Por faixa horária
 
 | faixa | Posts | Nota média | Alcance médio | Partilhas médias |
 | --- | --- | --- | --- | --- |
-| noite (21h+) | 9 | 0 | 7.1 | 0 |
-| tarde (14–18h) | 6 | 0 | 14.3 | 0 |
-| almoço (10–14h) | 6 | 0 | 7.8 | 0 |
+| noite (21h+) | 8 | 0 | 20.5 | 0 |
+| tarde (14–18h) | 5 | 0 | 14 | 0 |
+| almoço (10–14h) | 5 | 0 | 7.4 | 0 |
 
 ## Por cor
 
 | cor | Posts | Nota média | Alcance médio | Partilhas médias |
 | --- | --- | --- | --- | --- |
-| ? | 21 | 0 | 9.4 | 0 |
+| ? | 18 | 0 | 15.1 | 0 |
 
 ## Por dia da semana
 
 | dia_semana | Posts | Nota média | Alcance médio | Partilhas médias |
 | --- | --- | --- | --- | --- |
-| segunda-feira | 3 | 0 | 7 | 0 |
+| segunda-feira | 3 | 0 | 42 | 0 |
 | domingo | 3 | 0 | 17.3 | 0 |
 | sábado | 3 | 0 | 3 | 0 |
 | sexta-feira | 3 | 0 | 5.7 | 0 |
 | quinta-feira | 3 | 0 | 9 | 0 |
 | quarta-feira | 3 | 0 | 13.3 | 0 |
-| terça-feira | 3 | 0 | 10.3 | 0 |
